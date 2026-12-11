@@ -1,6 +1,6 @@
 <?php
 $array = [  
-
+ 
     "Serverless VS Monolithic" => "Lambda || trigger ( API gateway )",
 
     "Serverless framework" => "Use serverless package || deploy serverless || access and secret key from aws",
